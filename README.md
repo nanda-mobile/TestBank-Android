@@ -43,7 +43,7 @@ Explain the responsibility of each package.
 
 ## 6. API Integration
 Endpoint:
-https://jsonplaceholder.com/users
+https://jsonplaceholder.typicode.com/users
 
 Explain:
 - API request
