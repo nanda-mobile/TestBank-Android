@@ -45,8 +45,8 @@ Benefits: Reduces coupling, simplifies dependency management, and improves testa
 
 Dark Mode Support
 - Supports Light and Dark themes based on Android system settings.
-   -Uses Jetpack Compose isSystemInDarkTheme() for automatic theme detection.
-   -Applies Material 3 dynamic color schemes based on the selected theme.
+   - Uses Jetpack Compose isSystemInDarkTheme() for automatic theme detection.
+   - Applies Material 3 dynamic color schemes based on the selected theme.
 
 ## 5. Technology Stack
 - Kotlin
