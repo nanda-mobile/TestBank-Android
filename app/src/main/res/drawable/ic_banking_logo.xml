@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="512.03dp"
+    android:height="512.03dp"
+    android:viewportWidth="512.03"
+    android:viewportHeight="512.03">
+  <path
+      android:fillColor="#FF000000"
+      android:pathData="M390.43,414.57l24.09,-24.1l97.48,97.45l-24.09,24.1z"/>
+  <path
+      android:pathData="M238.41,0C106.75,0 0.01,106.74 0.01,238.4s106.74,238.4 238.4,238.4s238.4,-106.74 238.4,-238.4l0,0C476.81,106.74 370.08,0 238.41,0z"
+      android:fillColor="#E21B1B"/>
+  <path
+      android:fillColor="#FF000000"
+      android:pathData="M238.41,38.61c-110.33,-0.02 -199.78,89.41 -199.8,199.74c-0.02,110.33 89.41,199.78 199.74,199.8c110.33,0.02 199.78,-89.41 199.8,-199.74c0,-0 0,-0 0,-0.01C438.16,128.07 348.74,38.63 238.41,38.61z"/>
+  <path
+      android:pathData="M240.1,104l-108.56,72.8H348.66L240.1,104zM240.1,157.72c-6.63,0 -12,-5.37 -12,-12c0,-6.63 5.37,-12 12,-12c6.63,0 12,5.37 12,12c-0.01,6.62 -5.38,11.98 -12,11.98V157.72z"
+      android:fillColor="#FFFFFF"/>
+  <path
+      android:pathData="M123.4,307.11h233.4v22.74h-233.4z"
+      android:fillColor="#FFFFFF"/>
+  <path
+      android:pathData="M236.81,278.63v-9.32c-5,-0.01 -9.89,-1.42 -14.14,-4.06l2.22,-6.19c3.96,2.58 8.58,3.97 13.3,4c6.56,0 10.99,-3.78 10.99,-9.05c0,-5.08 -3.6,-8.22 -10.44,-10.99c-9.42,-3.69 -15.2,-7.94 -15.2,-16c0.12,-7.82 6.16,-14.26 13.95,-14.88V202.8h5.72v8.96c4.21,0.02 8.34,1.13 12,3.2l-2.32,6.1c-3.52,-2.1 -7.54,-3.18 -11.63,-3.14c-7.12,0 -9.79,4.25 -9.79,7.94c0,4.8 3.42,7.2 11.46,10.53c9.51,3.89 14.31,8.68 14.31,16.9c-0.15,8.19 -6.44,14.95 -14.59,15.7v9.6h-5.84v0.05H236.81z"
+      android:fillColor="#FFFFFF"/>
+  <path
+      android:pathData="M147.24,196.68h22.74v89.41h-22.74z"
+      android:fillColor="#FFFFFF"/>
+  <path
+      android:pathData="M182.5,196.68h22.74v89.41h-22.74z"
+      android:fillColor="#FFFFFF"/>
+  <path
+      android:pathData="M274.97,196.68h22.74v89.41h-22.74z"
+      android:fillColor="#FFFFFF"/>
+  <path
+      android:pathData="M310.21,196.68h22.74v89.41h-22.74z"
+      android:fillColor="#FFFFFF"/>
+</vector>
