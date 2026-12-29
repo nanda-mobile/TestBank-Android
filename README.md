@@ -27,7 +27,21 @@ AssessmentRepository
 - Repository pattern
 
 ## 4. Project Structure
-Explain the responsibility of each package.
+Presentation Layer
+-  Displays UI and handles user interactions.
+
+Domain Layer
+- Contains business logic and use cases. Independent of Android frameworks.
+
+Data Layer
+- Provides data through APIs, local storage and repositories.
+
+Dependency Injection (DI) Modules
+- Hilt is used to manage dependencies and object creation.
+    - NetworkModule: Provides a singleton Retrofit `UserApiService` with Gson converter and JSONPlaceholder API configuration.
+    - RepositoryModule: Uses `@Binds` to map repository interfaces (`AuthRepository`, `UserRepository`, `AccountRepository`) to their respective implementations.
+    
+Benefits: Reduces coupling, simplifies dependency management, and improves testability and maintainability.
 
 ## 5. Technology Stack
 - Kotlin
