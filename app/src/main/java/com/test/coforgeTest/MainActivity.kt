@@ -6,6 +6,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.material3.MaterialTheme
 import com.test.coforgeTest.presentation.AppNav
+import com.test.coforgeTest.ui.theme.RetailBankTestAppTheme
 import dagger.hilt.android.AndroidEntryPoint
 import dagger.hilt.android.HiltAndroidApp
 
@@ -15,7 +16,8 @@ class BankingTestApp : Application()
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContent { MaterialTheme { AppNav() } }
-
+        setContent {
+            RetailBankTestAppTheme { AppNav() }
+        }
     }
 }
